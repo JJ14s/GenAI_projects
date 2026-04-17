@@ -1,0 +1,4 @@
+Restart the failed job service and check logs.
+Verify database connection and retry job.
+Check disk space and clear temp files.
+Restart server and re-trigger batch job.
